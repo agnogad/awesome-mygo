@@ -5,13 +5,13 @@
 <p><strong>A curated list of desktop apps, tools and UI kits built with <a href="https://github.com/egoist/mygo">MyGo</a> — native Go UI, drawn on the GPU, no webview.</strong></p>
 
 <p><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat.svg"></a>
-<img alt="Projects" src="https://img.shields.io/badge/projects-374-00ADD8?style=flat-square">
+<img alt="Projects" src="https://img.shields.io/badge/projects-375-00ADD8?style=flat-square">
 <img alt="Stars" src="https://img.shields.io/badge/stars-10.8k-7c6cf6?style=flat-square">
 <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square"></p>
 
 <p><strong><a href="https://awesome-mygo.surge.sh">Browse the searchable site →</a></strong></p>
 
-<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 374 native desktop apps built with Go" width="760"></a></p>
+<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 375 native desktop apps built with Go" width="760"></a></p>
 
 </div>
 
@@ -19,7 +19,7 @@
 
 MyGo draws its own widgets on the GPU — no HTML, no JavaScript, no webview — so an app ships as a single Go binary of a few megabytes that opens instantly and sips memory. It also runs web frontends in the platform webview when you want one, and can mix both in the same window.
 
-This list collects what people have built with it: **374 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
+This list collects what people have built with it: **375 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
 
 ## Contents
 
@@ -315,7 +315,7 @@ Six projects that show what the toolkit feels like in practice:
 
 ## Productivity, Menu Bar & Launchers
 
-<sub>Launchers, timers, scratchpads and the small utilities that live in your menu bar. · 40 projects</sub>
+<sub>Launchers, timers, scratchpads and the small utilities that live in your menu bar. · 41 projects</sub>
 
 - **[henryyu333/shelf](https://github.com/henryyu333/shelf)** — A native macOS app built entirely in Go with the MyGo framework. <sub>★ 103 · Apache-2.0</sub>
 - **[egoist/uma](https://github.com/egoist/uma)** — A native menubar app for Umami.is. <sub>★ 44 · [go.mod](https://raw.githubusercontent.com/egoist/uma/main/go.mod)</sub>
@@ -342,6 +342,7 @@ Six projects that show what the toolkit feels like in practice:
 - **[ctzcs/Timer](https://github.com/ctzcs/Timer)** — An always-on-top desktop timer widget styled after physical visual timers: a 30-segment bar plus a seven-segment LCD.
 - **[dandibbert/textrouter](https://github.com/dandibbert/textrouter)** — TextSoap redesigned: one-click clipboard cleanup, readable find-and-replace, tabular batch replacement and visual action chains.
 - **[dddaniel1/easy-dict-linux](https://github.com/dddaniel1/easy-dict-linux)** — A multi-source dictionary and translator for Linux with native MyGo views. <sub>GPL-3.0 · [go.mod](https://github.com/dddaniel1/easy-dict-linux/blob/226339430a2d46699f0b76cf3705527bc9b3e582/go.mod)</sub>
+- **[DeliciousBuding/didadesk](https://github.com/DeliciousBuding/didadesk)** — A native desktop task companion for Dida365 / TickTick built with MyGo's native UI and DidaCLI, with a global quick-capture launcher, command palette and fail-closed single-occurrence recurring task rescheduling. <sub>MIT · [go.mod](https://raw.githubusercontent.com/DeliciousBuding/didadesk/main/go.mod)</sub>
 - **[feiniao233/MyCast](https://github.com/feiniao233/MyCast)** — Windows launcher built with Go/MyGo.
 - **[HanlunWang/simple-toggle](https://github.com/HanlunWang/simple-toggle)** — Turn any script into a managed menu bar switch on macOS. <sub>MIT</sub>
 - **[javatoai/sleepdock](https://github.com/javatoai/sleepdock)** — Native Go and MyGo sleep timer with tray controls. <sub>MIT</sub>
