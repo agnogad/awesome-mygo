@@ -5,13 +5,13 @@
 <p><strong>A curated list of desktop apps, tools and UI kits built with <a href="https://github.com/egoist/mygo">MyGo</a> — native Go UI, drawn on the GPU, no webview.</strong></p>
 
 <p><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat.svg"></a>
-<img alt="Projects" src="https://img.shields.io/badge/projects-374-00ADD8?style=flat-square">
+<img alt="Projects" src="https://img.shields.io/badge/projects-375-00ADD8?style=flat-square">
 <img alt="Stars" src="https://img.shields.io/badge/stars-10.8k-7c6cf6?style=flat-square">
 <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square"></p>
 
 <p><strong><a href="https://awesome-mygo.surge.sh">Browse the searchable site →</a></strong></p>
 
-<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 374 native desktop apps built with Go" width="760"></a></p>
+<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 375 native desktop apps built with Go" width="760"></a></p>
 
 </div>
 
@@ -19,7 +19,7 @@
 
 MyGo draws its own widgets on the GPU — no HTML, no JavaScript, no webview — so an app ships as a single Go binary of a few megabytes that opens instantly and sips memory. It also runs web frontends in the platform webview when you want one, and can mix both in the same window.
 
-This list collects what people have built with it: **374 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
+This list collects what people have built with it: **375 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
 
 ## Contents
 
@@ -388,7 +388,7 @@ Six projects that show what the toolkit feels like in practice:
 
 ## Storage, Files & Sync
 
-<sub>Object storage, backup, clipboard, file managers and disk tools. · 32 projects</sub>
+<sub>Object storage, backup, clipboard, file managers and disk tools. · 33 projects</sub>
 
 - **[OUBIGFA/WinTab](https://github.com/OUBIGFA/WinTab)** — A Windows 11 tool that opens every folder in the same window, with double-click-to-close on the title bar. <sub>★ 113 · MIT · [go.mod](https://github.com/OUBIGFA/WinTab/blob/4cde3eb837d239fd6de6ab17be2be6f14f798929/WinTab.Desktop/go.mod)</sub>
 - **[DejavuMoe/Pail](https://github.com/DejavuMoe/Pail)** — Cross-platform desktop manager for S3-compatible object storage: Amazon S3, MinIO, Cloudflare R2, VersityGW, Wasabi and other services that speak the S3 API. <sub>★ 54 · MIT</sub>
@@ -408,6 +408,7 @@ Six projects that show what the toolkit feels like in practice:
 - **[reixie/keeps](https://github.com/reixie/keeps)** — Keeps is a native macOS library for images, videos, GIFs, and web links. Collect inspiration, organize collections, and keep your library on your Mac. <sub>★ 1 · MIT · [go.mod](https://raw.githubusercontent.com/reixie/keeps/main/go.mod)</sub>
 - **[1e4DouWine/clipboard_go](https://github.com/1e4DouWine/clipboard_go)** — A simple clipboard tool written in Go with MyGo native UI. <sub>unverified</sub>
 - **[andrewtdiz/Disklens](https://github.com/andrewtdiz/Disklens)** — A native Windows and macOS disk usage explorer with treemaps and directory snapshot diffs. <sub>[go.mod](https://github.com/andrewtdiz/Disklens/blob/main/go.mod)</sub>
+- **[DeliciousBuding/rclonego](https://github.com/DeliciousBuding/rclonego)** — A native MyGo desktop app for transferring files, managing mounts, and verifying data with rclone. <sub>Apache-2.0 · [go.mod](https://raw.githubusercontent.com/DeliciousBuding/rclonego/main/go.mod)</sub>
 - **[hamidriaz1998/lookback](https://github.com/hamidriaz1998/lookback)** — Native semantic search for images and documents, running MyGo with EmbeddingGemma and Turso. <sub>MIT · [go.mod](https://github.com/hamidriaz1998/lookback/blob/main/go.mod)</sub>
 - **[huynhkinhao1910/scan-image](https://github.com/huynhkinhao1910/scan-image)** — Finder and Spotlight are slow on SMB network drives because every search asks the server again. Scan Image walks the tree once, keeps the index in RAM and on disk, then only rescans what changed.
 - **[HycJack/mygo-tendedero](https://github.com/HycJack/mygo-tendedero)** — Tendedero screenshot-line app, ported from SwiftUI/AppKit to MyGo (Go).

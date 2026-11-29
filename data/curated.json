@@ -4547,6 +4547,18 @@
    "unverified": false,
    "linux": false,
    "category": "system"
+  },
+  {
+   "name": "DeliciousBuding/rclonego",
+   "url": "https://github.com/DeliciousBuding/rclonego",
+   "description": "A native MyGo desktop app for transferring files, managing mounts, and verifying data with rclone.",
+   "stars": null,
+   "license": "Apache-2.0",
+   "website": null,
+   "evidence": "https://raw.githubusercontent.com/DeliciousBuding/rclonego/main/go.mod",
+   "unverified": false,
+   "linux": true,
+   "category": "files"
   }
  ]
 }

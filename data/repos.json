@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-05",
- "count": 374,
+ "count": 375,
  "repoUrl": "https://github.com/agnogad/awesome-mygo",
  "site": "https://awesome-mygo.surge.sh",
  "categories": [
@@ -50,7 +50,7 @@
    "id": "files",
    "title": "Storage, Files & Sync",
    "blurb": "Object storage, backup, clipboard, file managers and disk tools.",
-   "count": 32
+   "count": 33
   },
   {
    "id": "network",
@@ -5033,6 +5033,22 @@
    "evidence": "https://github.com/andrewtdiz/Disklens/blob/main/go.mod",
    "unverified": false,
    "linux": false,
+   "category": "files",
+   "status": "ok"
+  },
+  {
+   "name": "DeliciousBuding/rclonego",
+   "url": "https://github.com/DeliciousBuding/rclonego",
+   "description": "A native MyGo desktop app for transferring files, managing mounts, and verifying data with rclone.",
+   "stars": 0,
+   "license": "Apache-2.0",
+   "homepage": null,
+   "topics": [],
+   "pushed": "",
+   "archived": false,
+   "evidence": "https://raw.githubusercontent.com/DeliciousBuding/rclonego/main/go.mod",
+   "unverified": false,
+   "linux": true,
    "category": "files",
    "status": "ok"
   },
