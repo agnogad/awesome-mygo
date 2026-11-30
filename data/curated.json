@@ -4547,6 +4547,18 @@
    "unverified": false,
    "linux": false,
    "category": "system"
+  },
+  {
+   "name": "zcyoung2000/MyGuo",
+   "url": "https://github.com/zcyoung2000/MyGuo",
+   "description": "A desktop client for the Hongguo short-drama platform with recommendations, search, episode playback with danmaku and comments, and a local library, drawn with MyGo's native UI on macOS and Windows.",
+   "stars": null,
+   "license": null,
+   "website": null,
+   "evidence": "https://raw.githubusercontent.com/zcyoung2000/MyGuo/main/go.mod",
+   "unverified": false,
+   "linux": false,
+   "category": "media"
   }
  ]
 }

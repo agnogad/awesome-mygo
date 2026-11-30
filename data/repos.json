@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-05",
- "count": 374,
+ "count": 375,
  "repoUrl": "https://github.com/agnogad/awesome-mygo",
  "site": "https://awesome-mygo.surge.sh",
  "categories": [
@@ -32,7 +32,7 @@
    "id": "media",
    "title": "Media, Players & Download",
    "blurb": "Music and video players, downloaders and media library front ends.",
-   "count": 44
+   "count": 45
   },
   {
    "id": "productivity",
@@ -3568,6 +3568,22 @@
    "pushed": "2026-11-01",
    "archived": false,
    "evidence": null,
+   "unverified": false,
+   "linux": false,
+   "category": "media",
+   "status": "ok"
+  },
+  {
+   "name": "zcyoung2000/MyGuo",
+   "url": "https://github.com/zcyoung2000/MyGuo",
+   "description": "A desktop client for the Hongguo short-drama platform with recommendations, search, episode playback with danmaku and comments, and a local library, drawn with MyGo's native UI on macOS and Windows.",
+   "stars": 0,
+   "license": null,
+   "homepage": null,
+   "topics": [],
+   "pushed": "",
+   "archived": false,
+   "evidence": "https://raw.githubusercontent.com/zcyoung2000/MyGuo/main/go.mod",
    "unverified": false,
    "linux": false,
    "category": "media",
