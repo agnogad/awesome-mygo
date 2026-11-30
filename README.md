@@ -5,13 +5,13 @@
 <p><strong>A curated list of desktop apps, tools and UI kits built with <a href="https://github.com/egoist/mygo">MyGo</a> — native Go UI, drawn on the GPU, no webview.</strong></p>
 
 <p><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat.svg"></a>
-<img alt="Projects" src="https://img.shields.io/badge/projects-374-00ADD8?style=flat-square">
+<img alt="Projects" src="https://img.shields.io/badge/projects-375-00ADD8?style=flat-square">
 <img alt="Stars" src="https://img.shields.io/badge/stars-10.8k-7c6cf6?style=flat-square">
 <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square"></p>
 
 <p><strong><a href="https://awesome-mygo.surge.sh">Browse the searchable site →</a></strong></p>
 
-<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 374 native desktop apps built with Go" width="760"></a></p>
+<p><a href="https://awesome-mygo.surge.sh"><img src="site/og.png" alt="Awesome MyGo — 375 native desktop apps built with Go" width="760"></a></p>
 
 </div>
 
@@ -19,7 +19,7 @@
 
 MyGo draws its own widgets on the GPU — no HTML, no JavaScript, no webview — so an app ships as a single Go binary of a few megabytes that opens instantly and sips memory. It also runs web frontends in the platform webview when you want one, and can mix both in the same window.
 
-This list collects what people have built with it: **374 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
+This list collects what people have built with it: **375 projects**, from terminals and coding agents to music players, Git clients, database GUIs and component libraries. Every entry links to a public repository, and star counts were refreshed from the GitHub API when this page was generated.
 
 ## Contents
 
@@ -266,7 +266,7 @@ Six projects that show what the toolkit feels like in practice:
 
 ## Media, Players & Download
 
-<sub>Music and video players, downloaders and media library front ends. · 44 projects</sub>
+<sub>Music and video players, downloaders and media library front ends. · 45 projects</sub>
 
 - **[elianiva/meiro](https://github.com/elianiva/meiro)** — A lightweight desktop player for YouTube Music with a native interface instead of a browser one — about 100 MB of memory, playing without loading the YouTube Music web page, with Last.fm scrobbling, synced lyrics and colors that match each song. <sub>★ 289 · GPL-3.0 · [go.mod](https://raw.githubusercontent.com/elianiva/meiro/master/go.mod)</sub>
 - **[fzn0x/mixmusic](https://github.com/fzn0x/mixmusic)** — Spotify and YouTube Music in one player: one search, one queue, mixed playlists, synced lyrics and an equalizer with community themes, for macOS, Windows and Linux. <sub>★ 196 · GPL-3.0 · [go.mod](https://raw.githubusercontent.com/fzn0x/mixmusic/main/go.mod)</sub>
@@ -312,6 +312,7 @@ Six projects that show what the toolkit feels like in practice:
 - **[wobsoriano/glint](https://github.com/wobsoriano/glint)** — A Windows screenshot and screen recording app. <sub>MIT · [go.mod](https://github.com/wobsoriano/glint/blob/6319c4ca5d35f3798a814dfadcab136a2a13d305/go.mod)</sub>
 - **[xlanstar/yt-music-player](https://github.com/xlanstar/yt-music-player)** — A lightweight native YouTube Music player for macOS, Linux and Windows that keeps playing in the background. <sub>MIT · [go.mod](https://github.com/xlanstar/yt-music-player/blob/cb3eee7bbcdfd9586ba68e78e9402ad8d837f011/go.mod)</sub>
 - **[yaffalhakim1/playlist](https://github.com/yaffalhakim1/playlist)** — A native desktop player for YouTube playlists. MyGo, Onevra, Inter. No webview.
+- **[zcyoung2000/MyGuo](https://github.com/zcyoung2000/MyGuo)** — A desktop client for the Hongguo short-drama platform with recommendations, search, episode playback with danmaku and comments, and a local library, drawn with MyGo's native UI on macOS and Windows. <sub>[go.mod](https://raw.githubusercontent.com/zcyoung2000/MyGuo/main/go.mod)</sub>
 
 ## Productivity, Menu Bar & Launchers
 
